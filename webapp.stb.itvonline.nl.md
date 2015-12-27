@@ -19,6 +19,10 @@ This is the (web) application that runs on the `Motorola VIP1853` STBs
 * Version: 1.0
 * Skin: http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/VodCatalogue/1.0/DefaultSkin/VodCatalogue.json
 
+##### Files
+
+* http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/VodCatalogue/1.0/ScenarioVodCatalogue.js
+
 ## Images
 
 * Philips test image (animated): http://webapp.stb.itvonline.nl/images/Philips-Pattern-PM5644-1280x720-animated.gif
