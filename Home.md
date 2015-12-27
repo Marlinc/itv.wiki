@@ -9,6 +9,7 @@
 ## Details
 
 * Gateway: 10.87.128.1 (could be different per household?)
+
 ## Routes
 
 * Web services: 213.75.0.0/17
