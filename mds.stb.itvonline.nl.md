@@ -1,6 +1,8 @@
-# mds.stb.itvonline.nl API reference
+# Information
 
 * IP address: 213.75.116.131
+
+# Calls
 
 ## Search
 
