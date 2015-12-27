@@ -1,0 +1,1 @@
+* Useragent: `Mozilla/5.0 (QtEmbedded; Linux) AppleWebKit/534.34 (KHTML, like Gecko) NSN/1.0 Safari/534.34`
