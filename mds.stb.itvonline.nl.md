@@ -2,7 +2,7 @@
 
 * IP address: 213.75.116.131
 
-# Calls
+# Endpoints
 
 ## Search
 
