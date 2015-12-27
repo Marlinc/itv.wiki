@@ -12,6 +12,6 @@ This is the (web) application that runs on the `Motorola VIP1853` STBs
 
 * Philips test image (animated): http://webapp.stb.itvonline.nl/images/Philips-Pattern-PM5644-1280x720-animated.gif
 
-### Channel logo's
+### Channel logos
 
 * NPO 1: http://webapp.stb.itvonline.nl/images/new_logos/NPO%201_235x105-01.png
