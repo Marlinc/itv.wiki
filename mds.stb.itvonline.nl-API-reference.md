@@ -5,7 +5,7 @@ http://mds.stb.itvonline.nl/HESMetadataServer/CoDServlet?searchScope=title,actor
 ```
 
 ## Parameters
-* `searchScope`: Scope to search in. Available scopes: title, actors, directors and longDescription
+* `searchScope`: Scope to search in. Available scopes: `title`, `actors`, `directors` and `longDescription`
 * `value`: Text to search on
 * `operation`: Unknown?
 * `howMany`: Maximum number of results?
