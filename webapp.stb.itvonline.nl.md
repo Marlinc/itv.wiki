@@ -2,6 +2,10 @@
 
 * IP Address: 213.75.116.130
 
+## Verimatrix cert
+
+http://webapp.stb.itvonline.nl/rootcert.pem
+
 ## Webapp
 
 This is the (web) application that runs on the `Motorola VIP1853` STBs
