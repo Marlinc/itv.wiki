@@ -15,3 +15,4 @@ This is the (web) application that runs on the `Motorola VIP1853` STBs
 ### Channel logos
 
 * NPO 1: http://webapp.stb.itvonline.nl/images/new_logos/NPO%201_235x105-01.png
+* Fox: http://webapp.stb.itvonline.nl/images/new_logos/Fox.png
