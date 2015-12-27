@@ -22,6 +22,10 @@ This is the (web) application that runs on the `Motorola VIP1853` STBs
 
 * http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/Common/Modules/1.0/ModuleItemInfo.js
 
+#### PG
+
+* Version: 1.0
+
 #### VodCatalogue
 
 * Version: 1.0
