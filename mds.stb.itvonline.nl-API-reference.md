@@ -5,13 +5,13 @@ http://mds.stb.itvonline.nl/HESMetadataServer/CoDServlet?searchScope=title,actor
 ```
 
 ## Parameters
-* searchScope: Scope to search in. Available scopes: title, actors, directors and longDescription
-* value: Text to search on
-* operation: Unknown?
-* howMany: Maximum number of results?
-* startIndex: Offset to start from?
-* sort: Options for sorting results
-* subtypesVOD: Unknown?
-* unlockedPackages: Possibly subscribed packages?
-* hdcapable: Whether the STB is HD capable?
-* filterByRP: Unknown?
+* `searchScope`: Scope to search in. Available scopes: title, actors, directors and longDescription
+* `value`: Text to search on
+* `operation`: Unknown?
+* `howMany`: Maximum number of results?
+* `startIndex`: Offset to start from?
+* `sort`: Options for sorting results
+* `subtypesVOD`: Unknown?
+* `unlockedPackages`: Possibly subscribed packages?
+* `hdcapable`: Whether the STB is HD capable?
+* `filterByRP`: Unknown?
