@@ -33,6 +33,12 @@ Programma gemist
 * Messages (NL): http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/PG/1.0/messages_nl.json
 * Messages (EN): http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/PG/1.0/messages_en.json
 
+##### Catalogue
+
+```javascript
+fw.appManager.goToHtmlApp('PG', 'DefaultSkin', ['Catalogue']);
+```
+
 #### VodCatalogue
 
 * Version: 1.0
