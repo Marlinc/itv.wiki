@@ -47,6 +47,12 @@ This is the (web) application that runs on the `Motorola VIP1853` STBs
 * Messages (NL): http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/Help/1.0/messages_nl.json
 * Application: http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/Help/1.0/Help.js
 
+##### Scenarios
+
+##### Help
+
+* Scenario: http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/Help/1.0/ScenarioHelp.js
+
 ## Images
 
 * Philips test image (animated): http://webapp.stb.itvonline.nl/images/Philips-Pattern-PM5644-1280x720-animated.gif
