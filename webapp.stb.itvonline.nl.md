@@ -27,6 +27,7 @@ This is the (web) application that runs on the `Motorola VIP1853` STBs
 #### PG
 
 * Version: 1.0
+* Skin: http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/PG/1.0/DefaultSkin/PG.json
 
 #### VodCatalogue
 
