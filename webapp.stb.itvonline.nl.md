@@ -44,6 +44,7 @@ This is the (web) application that runs on the `Motorola VIP1853` STBs
 #### Help
 
 * Skin: http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/Help/1.0/DefaultSkin/Help.json
+* Style: http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/Help/1.0/DefaultSkin/appstyle.css
 * Messages (NL): http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/Help/1.0/messages_nl.json
 * Application: http://webapp.stb.itvonline.nl/webapp/data/0.18.17/Apps/Help/1.0/Help.js
 
